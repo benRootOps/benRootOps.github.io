@@ -1,0 +1,124 @@
+[
+  {
+    "id": "cloud-issam",
+    "title": "Cloud-ISSAM",
+    "subtitle": "Application web et infrastructure sécurisée",
+    "description": "Application web intégrant un frontend, un backend, un module SIEM et une infrastructure conteneurisée. Architecture microservices pour la gestion de notes académiques, avec reverse proxy et expérimentation Kubernetes (k3s).",
+    "category": "DevSecOps",
+    "status": "completed",
+    "featured": true,
+    "technologies": [
+      "React",
+      "Django REST",
+      "MariaDB",
+      "Docker",
+      "Kubernetes (k3s)",
+      "OpenResty",
+      "Python"
+    ],
+    "image": "assets/shot-dashboard.png",
+    "gallery": [
+      {
+        "src": "assets/shot-login.png",
+        "caption": "// connexion",
+        "alt": "Page de connexion Cloud-ISSAM"
+      },
+      {
+        "src": "assets/shot-dashboard.png",
+        "caption": "// dashboard admin",
+        "alt": "Dashboard d'administration Cloud-ISSAM avec statistiques"
+      },
+      {
+        "src": "assets/shot-enseignants.png",
+        "caption": "// gestion des enseignants",
+        "alt": "Gestion des enseignants — panneau d'administration"
+      },
+      {
+        "src": "assets/shot-notes.png",
+        "caption": "// saisie des notes",
+        "alt": "Saisie des notes des étudiants par un enseignant"
+      },
+      {
+        "src": "assets/shot-mobile-form.png",
+        "caption": "// responsive — formulaire",
+        "alt": "Vue mobile — sélection de la classe et de la matière",
+        "kind": "mobile"
+      },
+      {
+        "src": "assets/shot-mobile-nav.png",
+        "caption": "// responsive — navigation",
+        "alt": "Vue mobile — menu de navigation admin",
+        "kind": "mobile"
+      }
+    ],
+    "github": "https://github.com/benRootOps/DevSecOps",
+    "demo": "",
+    "features": [
+      "Reverse proxy routing",
+      "Log monitoring (web + SSH)",
+      "Intrusion detection system (SIEM custom)",
+      "Automated IP blocking",
+      "Full containerized deployment"
+    ],
+    "achievements": [
+      "Built full cloud architecture",
+      "Kubernetes (k3s) cluster experiment",
+      "Debugged pods, PVC and image issues",
+      "Implemented basic SIEM system"
+    ],
+    "architecture": {
+      "src": "assets/architecture.png",
+      "alt": "Diagramme d'architecture de Cloud-ISSAM : client → OpenResty (reverse proxy + SSL) → cluster Kubernetes k3s (React frontend, Django REST backend, CoreDNS, Ingress Traefik, agents SIEM en DaemonSet) → base de données externe, avec lecture des logs OpenResty et SSH par le SIEM pour ban/unban automatique via iptables.",
+      "caption": "// cliquer pour agrandir — flux client → OpenResty → cluster k3s (frontend/backend/SIEM) → base de données"
+    },
+    "highlight": {
+      "title": "Security in action — SIEM",
+      "frameTitle": "siem-web_1 — logs temps réel",
+      "image": "assets/siem-log.png",
+      "alt": "Logs du SIEM custom : détection de dépassement de seuil (rule_6) sur une IP, puis blocage automatique après 10 correspondances en 60 secondes",
+      "note": "Extrait des logs du SIEM : détection d'une IP dépassant le seuil de requêtes (**rule_6**, 10 requêtes / 60s) puis **blocage automatique** via iptables — avec unban programmé après le délai configuré."
+    }
+  },
+  {
+    "id": "univora",
+    "title": "UNIVORA",
+    "subtitle": "Développement assisté par intelligence artificielle",
+    "description": "Challenge personnel visant à générer une application avec l'IA, puis à la sécuriser et à la déployer. L'objectif : montrer qu'une IA peut accélérer la création d'une application, le développeur se concentrant sur la validation, la sécurisation et le déploiement.",
+    "category": "AI Engineering / DevSecOps",
+    "status": "completed",
+    "featured": true,
+    "technologies": [],
+    "image": "",
+    "gallery": [],
+    "github": "https://github.com/benRootOps/DevSecOps",
+    "demo": "",
+    "details": [
+      "Conception du besoin",
+      "Génération assistée par IA",
+      "Vérification et sécurisation",
+      "Préparation du déploiement"
+    ]
+  },
+  {
+    "id": "mj-monitor-agent",
+    "title": "MJ Monitor Agent",
+    "subtitle": "Agent de monitoring et automatisation",
+    "description": "Projet en cours de développement autour de la surveillance des infrastructures.",
+    "category": "Monitoring / AI",
+    "status": "in-progress",
+    "featured": true,
+    "private": true,
+    "technologies": ["Python", "Prometheus", "Grafana"],
+    "image": "",
+    "gallery": [],
+    "github": "https://github.com/benRootOps/mjb-monitor",
+    "demo": "",
+    "details": [
+      "Démarrage avec la commande mjb-monitor up",
+      "Intégration de Prometheus et Grafana"
+    ],
+    "planned": [
+      "Évolution vers des fonctionnalités intelligentes (IA) — objectif futur, pas encore implémenté"
+    ]
+  }
+]

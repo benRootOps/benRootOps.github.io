@@ -78,9 +78,14 @@ form.contact-form {
   font-family: var(--mono);
 }
 
-
 @media (max-width: 860px) {
   .contact-grid {
     grid-template-columns: 1fr;
   }
+}
+
+.form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
 }

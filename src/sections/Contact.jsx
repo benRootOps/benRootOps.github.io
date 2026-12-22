@@ -2,7 +2,13 @@ import SectionTitle from "../components/SectionTitle.jsx";
 import profile from "../data/profile.json";
 import "./Contact.css";
 
-const ico = { viewBox: "0 0 24 24", fill: "none", stroke: "currentColor", strokeWidth: 2, "aria-hidden": true };
+const ico = {
+  viewBox: "0 0 24 24",
+  fill: "none",
+  stroke: "currentColor",
+  strokeWidth: 2,
+  "aria-hidden": true,
+};
 
 const MAIL = (
   <svg {...ico}>
@@ -29,7 +35,24 @@ const PIN = (
   </svg>
 );
 
+const WA = (
+  <svg {...ico}>
+    <path d="M21 11.5a8.4 8.4 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.7a8.4 8.4 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.4 8.4 0 0 1 3.8-.9h.5a8.5 8.5 0 0 1 8 8v.5z" />
+  </svg>
+);
+
+// Lien officiel "Click to Chat" : https://wa.me/<numéro international sans +>?text=...
+// Statique, sans backend ni clé API : compatible GitHub Pages.
+// Tant que "whatsapp" est vide dans profile.json, rien n'est affiché.
+function waLink(number, text) {
+  const digits = String(number || "").replace(/\D/g, "");
+  if (digits.length < 8) return "";
+  return `https://wa.me/${digits}?text=${encodeURIComponent(text)}`;
+}
+
 export default function Contact() {
+  const waDirect = waLink(profile.whatsapp, profile.whatsappMessage);
+
   // Le formulaire n'envoie rien : il ouvre le client mail avec le message pré-rempli.
   const handleSubmit = (e) => {
     e.preventDefault();
@@ -37,6 +60,15 @@ export default function Contact() {
     const name = data.get("name");
     const email = data.get("email");
     const message = data.get("message");
+    // Bouton "WhatsApp" du formulaire : ouvre la conversation avec le message pré-rempli
+    if (e.nativeEvent.submitter?.dataset?.channel === "whatsapp") {
+      const url = waLink(
+        profile.whatsapp,
+        `${message}\n\n— ${name} (${email})`,
+      );
+      if (url) window.open(url, "_blank", "noopener,noreferrer");
+      return;
+    }
     const subject = encodeURIComponent(`Contact portfolio — ${name}`);
     const body = encodeURIComponent(`${message}\n\n—\n${name}\n${email}`);
     window.location.href = `mailto:${profile.email}?subject=${subject}&body=${body}`;
@@ -59,18 +91,35 @@ export default function Contact() {
             </li>
             <li>
               {LINKEDIN}
-              <a href={profile.linkedin} target="_blank" rel="noopener noreferrer">
+              <a
+                href={profile.linkedin}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 <div className="lab">LinkedIn</div>
                 <div className="val">{profile.linkedinHandle}</div>
               </a>
             </li>
             <li>
               {GITHUB}
-              <a href={profile.github} target="_blank" rel="noopener noreferrer">
+              <a
+                href={profile.github}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 <div className="lab">GitHub</div>
                 <div className="val">{profile.githubHandle}</div>
               </a>
             </li>
+            {waDirect && (
+              <li>
+                {WA}
+                <a href={waDirect} target="_blank" rel="noopener noreferrer">
+                  <div className="lab">WhatsApp</div>
+                  <div className="val">Discuter sur WhatsApp</div>
+                </a>
+              </li>
+            )}
             <li>
               {PIN}
               <div>
@@ -83,22 +132,59 @@ export default function Contact() {
           <form className="contact-form" onSubmit={handleSubmit}>
             <div className="field">
               <label htmlFor="fname">Nom</label>
-              <input type="text" id="fname" name="name" required placeholder="Votre nom" autoComplete="name" />
+              <input
+                type="text"
+                id="fname"
+                name="name"
+                required
+                placeholder="Votre nom"
+                autoComplete="name"
+              />
             </div>
             <div className="field">
               <label htmlFor="femail">Email</label>
-              <input type="email" id="femail" name="email" required placeholder="vous@exemple.com" autoComplete="email" />
+              <input
+                type="email"
+                id="femail"
+                name="email"
+                required
+                placeholder="vous@exemple.com"
+                autoComplete="email"
+              />
             </div>
             <div className="field">
               <label htmlFor="fmsg">Message</label>
-              <textarea id="fmsg" name="message" required placeholder="Décrivez l'opportunité ou votre demande…" />
+              <textarea
+                id="fmsg"
+                name="message"
+                required
+                placeholder="Décrivez l'opportunité ou votre demande…"
+              />
             </div>
-            <button type="submit" className="btn btn-primary" style={{ alignSelf: "flex-start" }}>
-              Send Message
-            </button>
+            <div className="form-actions">
+              <button
+                type="submit"
+                className="btn btn-primary"
+                data-channel="email"
+              >
+                Send by Email
+              </button>
+              {waDirect && (
+                <button
+                  type="submit"
+                  className="btn btn-ghost"
+                  data-channel="whatsapp"
+                >
+                  Send on WhatsApp
+                </button>
+              )}
+            </div>
             <p className="form-note">
-              // ouvre votre client email avec le message pré-rempli — aucune donnée n&apos;est
-              stockée sur ce site.
+              // Email : ouvre votre client mail avec le message pré-rempli
+              {waDirect
+                ? " · WhatsApp : ouvre la conversation avec le message pré-rempli"
+                : ""}
+              . Aucune donnée n&apos;est stockée sur ce site.
             </p>
           </form>
         </div>

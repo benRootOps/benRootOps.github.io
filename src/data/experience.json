@@ -2,8 +2,18 @@
   "title": "$ cat experience.log — DevSecOps Self-Training (56 days)",
   "entries": [
     { "tag": "BUILD", "text": "Built full cloud architecture from scratch" },
-    { "tag": "DEPLOY", "text": "Deployed microservices using Docker & Kubernetes" },
-    { "tag": "SECURE", "text": "Implemented monitoring and security mechanisms" },
-    { "tag": "DEBUG", "text": "Debugged production-like environments", "note": "pods, PVCs, image builds" }
+    {
+      "tag": "DEPLOY",
+      "text": "Deployed microservices using Docker & Kubernetes"
+    },
+    {
+      "tag": "SECURE",
+      "text": "Implemented monitoring and security mechanisms"
+    },
+    {
+      "tag": "DEBUG",
+      "text": "Debugged production-like environments",
+      "note": "pods, PVCs, image builds"
+    }
   ]
 }

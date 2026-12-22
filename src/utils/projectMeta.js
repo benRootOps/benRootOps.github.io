@@ -1,0 +1,1 @@
+export const STATUS_LABEL = { completed: "Terminé", "in-progress": "En cours" };

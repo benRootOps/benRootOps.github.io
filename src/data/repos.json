@@ -1,32 +1,47 @@
 [
   {
+    "name": "MJB Monitor Agent",
+    "description": "MJB Monitor - Déploie une stack de monitoring complète Prometheus + Grafana en une seule commande. Pensé pour les PME et les freelances qui n'ont pas le temps ni les moyens de onfigurer tout ça à la main.",
+    "url": "https://github.com/benRootOps/mjb-monitor",
+    "languages": [{ "name": "Python", "color": "#3572a5" }]
+  },
+  {
     "name": "Cloud-ISSAM",
-    "description": "Architecture cloud microservices sécurisée — le projet principal du portfolio.",
-    "url": "",
+    "description": "Cloud-ISSAM est une application web de gestion de notes universitaire pensé pour automatiser le calcul des notes des étudiants (CC et SN) et l'organisation du personnel enseignant d'une université (Planning, saisie des notes, rapport pdf).",
+    "url": "https://github.com/benRootOps/DevSecOps",
+    "languages": [
+      { "name": "Python (Django)", "color": "#3572a5" },
+      { "name": "React", "color": "#61dafb" }
+    ]
+  },
+  {
+    "name": "MJB Sentinel",
+    "description": "Sentinel - SIEM léger qui protège ton serveur des attaques par brute force SSH et Web. Il analyse les logs en temps réel, détecte les tentatives de connexion répétées et bannit automatiquement les IP malveillantes, puis les débloque après expiration. Une défense active qui réagit en quelques secondes, sans que tu aies besoin de surveiller tes logs 24h/24.",
+    "url": "https://github.com/benRootOps/DevSecOps",
     "languages": [
       { "name": "Python", "color": "#3572a5" },
-      { "name": "React", "color": "#61dafb" }
+      { "name": "Shell", "color": "#89e051" }
+    ]
+  },
+  {
+    "name": "Univora",
+    "description": "Univora — Prototype d'application de gestion universitaire générée par IA, puis auditée et sécurisée pour la production. Chaque université crée son compte et dispose de son propre espace pour gérer son établissement. Le but n'était pas de construire un SaaS complet, mais de prouver un point : une IA peut générer une app belle et fonctionnelle, mais c'est à l'humain de la sécuriser. J'ai audité le code généré, corrigé les failles, sécurisé l'authentification, les entrées et les accès, pour obtenir une base propre et déployable.",
+    "url": "https://github.com/benRootOps/DevSecOps",
+    "languages": [
+      { "name": "PHP (Laravel)", "color": "#3572a5" },
+      { "name": "JavaSript (React)", "color": "#89e051" }
     ]
   },
   {
     "name": "Kubernetes Experiments",
     "description": "Manifests k3s, debug de clusters, réseau et stockage persistant.",
-    "url": "",
+    "url": "https://github.com/benRootOps/DevSecOps",
     "languages": [{ "name": "YAML", "color": "#326ce5" }]
   },
   {
     "name": "Docker Projects",
     "description": "Images et Compose stacks pour environnements multi-services.",
-    "url": "",
+    "url": "https://github.com/benRootOps/DevSecOps",
     "languages": [{ "name": "Dockerfile", "color": "#384d54" }]
-  },
-  {
-    "name": "Security Scripts",
-    "description": "Détection d'intrusion, gestion de bans IP, automatisation de logs.",
-    "url": "",
-    "languages": [
-      { "name": "Python", "color": "#3572a5" },
-      { "name": "Shell", "color": "#89e051" }
-    ]
   }
 ]
