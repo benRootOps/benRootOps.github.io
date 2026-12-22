@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MBA Joseph Benjamin — Junior DevSecOps Engineer | Cloud · Infrastructure · Automation</title>
+    <meta
+      name="description"
+      content="Portfolio de MBA Joseph Benjamin, Junior DevSecOps Engineer basé à Yaoundé, Cameroun. Docker, Kubernetes (k3s), automatisation, monitoring."
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Applique le thème sauvegardé AVANT le rendu : évite le flash clair/sombre -->
+    <script>
+      try {
+        var t = localStorage.getItem("portfolio-theme") || "dark";
+        document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

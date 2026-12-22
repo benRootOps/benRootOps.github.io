@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Cloud-ISSAM",
+    "description": "Architecture cloud microservices sécurisée — le projet principal du portfolio.",
+    "url": "",
+    "languages": [
+      { "name": "Python", "color": "#3572a5" },
+      { "name": "React", "color": "#61dafb" }
+    ]
+  },
+  {
+    "name": "Kubernetes Experiments",
+    "description": "Manifests k3s, debug de clusters, réseau et stockage persistant.",
+    "url": "",
+    "languages": [{ "name": "YAML", "color": "#326ce5" }]
+  },
+  {
+    "name": "Docker Projects",
+    "description": "Images et Compose stacks pour environnements multi-services.",
+    "url": "",
+    "languages": [{ "name": "Dockerfile", "color": "#384d54" }]
+  },
+  {
+    "name": "Security Scripts",
+    "description": "Détection d'intrusion, gestion de bans IP, automatisation de logs.",
+    "url": "",
+    "languages": [
+      { "name": "Python", "color": "#3572a5" },
+      { "name": "Shell", "color": "#89e051" }
+    ]
+  }
+]

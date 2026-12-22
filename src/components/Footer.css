@@ -1,0 +1,14 @@
+/* Footer — repris de folio.txt */
+footer {
+  padding: 36px 0;
+  text-align: center;
+}
+footer p {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  font-family: var(--mono);
+}
+footer .heart {
+  color: var(--accent-2);
+}
+

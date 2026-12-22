@@ -1,0 +1,40 @@
+/* Experience — repris de folio.txt */
+.log-card {
+  background: #0b1220;
+  color: #c9d3e0;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  font-family: var(--mono);
+  font-size: 0.86rem;
+  overflow: hidden;
+}
+.log-header {
+  padding: 14px 20px;
+  border-bottom: 1px solid #1e293b;
+  color: #8b96a8;
+  font-size: 0.78rem;
+  background: #111a2c;
+}
+.log-body {
+  padding: 22px 24px;
+}
+.log-entry {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 16px;
+  align-items: flex-start;
+}
+.log-entry:last-child {
+  margin-bottom: 0;
+}
+.log-entry .tag {
+  color: #34d399;
+  flex-shrink: 0;
+}
+.log-entry .txt {
+  color: #c9d3e0;
+}
+.log-entry .dim {
+  color: #5b6472;
+}
+

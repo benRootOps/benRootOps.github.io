@@ -1,0 +1,75 @@
+/* Terminal — repris de folio.txt */
+/* terminal */
+.terminal {
+  background: #0b1220;
+  border: 1px solid #1e293b;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px -20px rgba(0, 0, 0, 0.5);
+  font-family: var(--mono);
+  font-size: 0.84rem;
+}
+.terminal-bar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 14px;
+  background: #111a2c;
+  border-bottom: 1px solid #1e293b;
+}
+.terminal-bar span {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  display: inline-block;
+}
+.terminal-bar .r {
+  background: #ef4444;
+}
+.terminal-bar .y {
+  background: #f59e0b;
+}
+.terminal-bar .g {
+  background: #22c55e;
+}
+.terminal-bar .title {
+  margin-left: 8px;
+  color: #8b96a8;
+  font-size: 0.75rem;
+}
+.terminal-body {
+  padding: 20px 18px;
+  min-height: 260px;
+  color: #c9d3e0;
+}
+.terminal-body .line {
+  margin-bottom: 8px;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+.terminal-body .prompt {
+  color: #34d399;
+}
+.terminal-body .path {
+  color: #38bdf8;
+}
+.terminal-body .out {
+  color: #8b96a8;
+}
+.terminal-body .ok {
+  color: #34d399;
+}
+.terminal-body .cursor {
+  display: inline-block;
+  width: 7px;
+  height: 14px;
+  background: #38bdf8;
+  vertical-align: middle;
+  animation: blink 1s step-end infinite;
+}
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+

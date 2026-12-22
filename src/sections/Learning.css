@@ -1,0 +1,28 @@
+/* Learning — repris de folio.txt (barres de progression retirées) */
+.learn-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+}
+.learn-card {
+  border: 1px dashed var(--border);
+  border-radius: var(--radius);
+  padding: 22px;
+  background: var(--bg-alt);
+}
+.learn-card .pct {
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  color: var(--accent-2);
+  margin-bottom: 8px;
+}
+.learn-card h3 {
+  font-family: var(--mono);
+  font-size: 0.95rem;
+  margin-bottom: 8px;
+}
+.learn-card p {
+  font-size: 0.86rem;
+  color: var(--text-muted);
+}
+

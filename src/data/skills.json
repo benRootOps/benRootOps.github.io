@@ -1,0 +1,34 @@
+[
+  {
+    "id": "infra",
+    "icon": "infra",
+    "title": "Infrastructure et systèmes",
+    "items": ["Linux (Ubuntu)", "Docker", "Docker Compose", "Kubernetes / k3s", "Reverse proxy (OpenResty)"]
+  },
+  {
+    "id": "devsecops",
+    "icon": "security",
+    "title": "DevSecOps et sécurité",
+    "items": [
+      "CI/CD",
+      "Trivy",
+      "Sécurité applicative",
+      "Analyse de vulnérabilités",
+      "SIEM (analyse de logs)",
+      "Détection d'intrusion",
+      "iptables (blocage d'IP)"
+    ]
+  },
+  {
+    "id": "dev",
+    "icon": "dev",
+    "title": "Développement",
+    "items": ["Python", "JavaScript", "React", "Django REST Framework", "Git / GitHub"]
+  },
+  {
+    "id": "monitoring",
+    "icon": "monitoring",
+    "title": "Monitoring et automatisation",
+    "items": ["Prometheus", "Grafana", "Scripts Python", "Automatisation", "YAML / JSON"]
+  }
+]

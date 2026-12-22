@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Kubernetes Advanced Networking",
+    "description": "NetworkPolicies, CNI internals, service mesh fundamentals."
+  },
+  {
+    "title": "CI/CD Pipelines",
+    "description": "Automating build, test and deploy workflows end-to-end."
+  },
+  {
+    "title": "Cloud Security Practices",
+    "description": "Hardening, least-privilege IAM, and secure-by-default infra."
+  }
+]
